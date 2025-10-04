@@ -1,0 +1,67 @@
+ID,Producto,RangoEdadID,Precio,id,rango_edad,peso
+0,Montessori Bead Maze (Ábaco/enredo de cuentas Montessori),1,11.85,1,0 a 1,0.012454592631032694
+1,Play-Doh Science Lab (Laboratorio científico con plastilina),1,12.25,1,0 a 1,0.009580455870025149
+2,Magnetic Tiles STEM (Baldosas magnéticas STEM),2,15.58,2,1 a 2,0.01868188894654904
+3,Foam Building Block Set (Bloques de espuma para construcción creativa),2,17.77,2,1 a 2,0.014370683805037723
+4,Melissa & Doug Wooden Geography Puzzles (Rompecabezas de madera de geografía),2,11.92,2,1 a 2,0.014370683805037723
+5,Snap Circuits Junior (Circuitos electrónicos para principiantes),3,13.79,3,2 a 4,0.023951139675062873
+6,Cubetto Playset (Robot de madera programable),3,17.42,3,2 a 4,0.023951139675062873
+7,LEGO Education BricQ Motion (LEGO Educación de movimiento y física),3,13.85,3,2 a 4,0.03592670951259431
+8,Kano Coding Kit (Kit de codificación para niños),4,14.11,4,4 a 6,0.031136481577581736
+9,Osmo Learning System (Sistema de aprendizaje interactivo Osmo),4,14.68,4,4 a 6,0.03592670951259431
+10,Smart Globe Explorer (Globo terráqueo interactivo ),4,15.65,4,4 a 6,0.023951139675062873
+11,Microscope Starter Kit (Kit de microscopio escolar),4,15.44,4,4 a 6,0.023951139675062873
+12,Robot Mouse Coding (Ratón robot programable),4,16.8,4,4 a 6,0.031136481577581736
+13,Marble Run STEM (Carrera de canicas educativa),4,15.7,4,4 a 6,0.031136481577581736
+14,Tinkering Labs Electric Motors (Laboratorio de motores eléctricos),5,18.3,5,7 a 10,0.01676579777254401
+15,Thames & Kosmos Chemistry Kit (Kit de química para jóvenes),5,20.81,5,7 a 10,0.02514869665881602
+16,Solar System Orrery Model (Modelo mecánico del sistema solar),5,19.78,5,7 a 10,0.021795537104307216
+17,Dinosaur Dig Kit (Kit de excavación arqueológica de dinosaurios),5,17.15,5,7 a 10,0.01676579777254401
+18,Arduino Starter Kit (Kit de inicio Arduino para jóvenes),6,14.85,6,9 a 12,0.017963354756297154
+19,Makey Makey Invention Kit (Kit de invención electrónica Makey Makey),6,18.98,6,9 a 12,0.011975569837531437
+20,3Doodler Start (Pluma de impresión 3D para niños),6,14.26,6,9 a 12,0.011975569837531437
+21,K'NEX Education Set (Set de construcción educativo K'NEX),6,18.14,6,9 a 12,0.011975569837531437
+22,Microscope & Lab Kit (Microscopio y laboratorio escolar),6,15.02,6,9 a 12,0.011975569837531437
+23,Coding Robot Dash (Robot Dash de programación),6,18.61,6,9 a 12,0.015568240788790868
+24,STEM Lab Kit (Kit de laboratorio STEM),6,16.0,6,9 a 12,0.015568240788790868
+25,Electronic Music Maker (Creador de música electrónica educativa),6,13.75,6,9 a 12,0.011975569837531437
+26,Wooden Abacus (Ábaco de madera clásico),1,13.68,1,0 a 1,0.009580455870025149
+27,Shape Sorter Montessori (Clasificador de formas Montessori),1,19.61,1,0 a 1,0.012454592631032694
+28,Number Blocks (Bloques de números para matemáticas tempranas),2,53.18,2,1 a 2,0.007185341902518861
+29,Letter Tracing Board (Tablero de trazado de letras),2,14.6,2,1 a 2,0.014370683805037723
+30,Geoboard (Geoplano matemático),3,15.32,3,2 a 4,0.023951139675062873
+31,Montessori Balance Scale (Balanza educativa Montessori),3,17.11,3,2 a 4,0.031136481577581736
+32,Solar Car Kit (Kit de coche solar),5,16.12,5,7 a 10,0.01676579777254401
+33,Wind Turbine Kit (Kit de turbina eólica),5,18.43,5,7 a 10,0.01676579777254401
+34,Crystal Growing Kit (Kit de crecimiento de cristales),5,17.98,5,7 a 10,0.01676579777254401
+35,Circuit Maze (Laberinto de circuitos eléctricos),5,20.93,5,7 a 10,0.01676579777254401
+36,Gravity Maze (Laberinto de gravedad),5,19.53,5,7 a 10,0.01676579777254401
+37,Math Dice Junior (Dados matemáticos para cálculos rápidos),5,17.48,5,7 a 10,0.01676579777254401
+38,Fraction Tiles (Baldosas de fracciones),6,20.32,6,9 a 12,0.011975569837531437
+39,Tangram Puzzle (Rompecabezas tangram),6,24.64,6,9 a 12,0.011975569837531437
+40,Pattern Blocks (Bloques de patrones geométricos),3,15.92,3,2 a 4,0.023951139675062873
+41,Spelling Bee Game (Juego de ortografía en inglés),6,22.88,6,9 a 12,0.011975569837531437
+42,Coding Board Game (Juego de mesa de programación),6,22.55,6,9 a 12,0.015568240788790868
+43,Anatomy Model (Modelo anatómico humano),6,15.19,6,9 a 12,0.011975569837531437
+44,Human Body Puzzle (Rompecabezas del cuerpo humano),4,16.97,4,4 a 6,0.023951139675062873
+45,Weather Station Kit (Kit de estación meteorológica escolar),7,9.14,7,12 a 15,0.004790227935012575
+46,Planetarium Projector (Proyector de planetario educativo),7,10.97,7,12 a 15,0.007185341902518861
+47,DNA Model Kit (Kit de modelo de ADN),7,10.23,7,12 a 15,0.007185341902518861
+48,Hydraulic Arm Kit (Kit de brazo hidráulico),7,10.12,7,12 a 15,0.007185341902518861
+49,Robotics Starter Kit (Kit de inicio en robótica),7,10.92,7,12 a 15,0.007185341902518861
+50,Magnet Science Kit (Kit de ciencia magnética),7,9.37,7,12 a 15,0.004790227935012575
+51,Astronomy Telescope (Telescopio de astronomía escolar),7,10.27,7,12 a 15,0.007185341902518861
+52,Constellation Map (Mapa de constelaciones),7,9.03,7,12 a 15,0.004790227935012575
+53,Biology Dissection Kit (Kit de disección biológica escolar),7,10.81,7,12 a 15,0.007185341902518861
+54,Aquaponics Kit (Kit de acuaponía educativa),7,6.26,7,12 a 15,0.004790227935012575
+55,Compost Science Kit (Kit de compostaje escolar),7,6.81,7,12 a 15,0.004790227935012575
+56,Montessori Bead Maze Mini (Mini enredo de cuentas Montessori),1,5.59,1,0 a 1,0.008303061754021797
+57,Play-Doh Math Shapes (Plastilina para figuras matemáticas),1,25.88,1,0 a 1,0.0047902279350125745
+58,Magnetic Tiles Geometry (Baldosas magnéticas de geometría),2,32.9,2,1 a 2,0.007185341902518861
+59,Foam Engineering Blocks (Bloques de espuma de ingeniería),2,33.74,2,1 a 2,0.007185341902518861
+60,Melissa & Doug World Map Puzzle (Rompecabezas de mapa mundial),2,28.83,2,1 a 2,0.007185341902518861
+61,Snap Circuits Light (Circuitos electrónicos con luz),3,31.87,3,2 a 4,0.011975569837531437
+62,Cubetto Adventure Pack (Paquete de aventuras para robot de madera),3,30.09,3,2 a 4,0.011975569837531437
+63,LEGO Education WeDo (LEGO Educación de robótica),3,32.19,3,2 a 4,0.017963354756297154
+64,Kano Coding Kit Advanced (Kit avanzado de codificación Kano),6,51.94,6,9 a 12,0.007784120394395434
+65,Osmo Creative Starter Kit (Kit de creatividad Osmo),4,63.4,4,4 a 6,0.017963354756297154
